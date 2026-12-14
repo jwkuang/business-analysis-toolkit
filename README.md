@@ -148,3 +148,9 @@ type: strategy-toolkit
 □ 有没有说清楚"不做哪件事其他全部白做"？
 □ 方案的失效条件和边界在哪？
 ```
+
+## 文档许可 / Documentation license
+
+本项目的原创文档和模板按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。转载、改编或商用请署名、链接许可证并标明改动。代码片段和第三方材料不在授权范围内。具体文件及例外见 [LICENSE.md](LICENSE.md)。
+
+The original documentation and templates are licensed under CC BY 4.0 within the scope stated in [LICENSE.md](LICENSE.md). Code snippets and third-party material are excluded.
